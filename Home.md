@@ -1,1 +1,1 @@
-Welcome to the dnscache wiki!测试
+Welcome to the dnscache wiki!
